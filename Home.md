@@ -1,1 +1,1 @@
-Welcome to the oscplotlib wiki!
+Welcome to the `oscplotlib` wiki!
